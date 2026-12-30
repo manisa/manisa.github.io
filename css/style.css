@@ -41,3 +41,15 @@ ul.posts {
 ul.posts li {
     list-style: none;
 }
+
+/* Use more of the screen on phones */
+@media (max-width: 600px) {
+    body {
+        margin: 30px auto;
+        width: 88%;
+    }
+    nav ul li, footer ul li {
+        display: inline-block;
+        line-height: 2;
+    }
+}
