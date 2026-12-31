@@ -1,55 +1,232 @@
+/* Brick red comes from Nepali temple walls, as in the temple drawing. */
+:root {
+    --ink: #23282a;
+    --brick: #a03522;
+    --rule: #d5d8d8;
+    --font: 'Alegreya Sans', 'Gill Sans', 'Trebuchet MS', sans-serif;
+    --edge: clamp(20px, 5vw, 64px);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+}
+
 body {
-    margin: 60px auto;
-    width: 70%;
+    margin: 0;
+    background: #fff;
+    color: var(--ink);
+    font-family: var(--font);
+    font-size: 1.3125rem;
+    line-height: 1.5;
 }
-nav ul, footer ul {
-    font-family: 'Roboto', 'Helvetica', 'Arial', 'Sans-Serif';
-    padding: 0px;
-    list-style: none;
-    font-weight: bold;
+
+h1,
+h2,
+h3 {
+    margin: 0;
+    font-weight: 700;
+    line-height: 1.15;
 }
-nav ul li, footer ul li {
-    display: inline;
-    margin-right: 20px;
+
+h1 {
+    margin-bottom: 0.45em;
+    font-size: clamp(2.6rem, 6vw, 4rem);
 }
+
+h2 {
+    font-size: clamp(1.9rem, 3.4vw, 2.4rem);
+}
+
+h3 {
+    margin-bottom: 0.3em;
+    font-size: 1.6rem;
+}
+
+p {
+    margin: 0 0 1em;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
 a {
-    text-decoration: none;
-    color: #999;
+    color: var(--brick);
+    text-decoration-thickness: 1px;
+    text-underline-offset: 0.16em;
 }
+
 a:hover {
+    text-decoration-thickness: 2px;
+}
+
+:focus-visible {
+    outline: 3px solid var(--brick);
+    outline-offset: 3px;
+}
+
+img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wrap {
+    max-width: 1120px;
+    margin: 0 auto;
+    padding: 0 var(--edge);
+}
+
+.skip-link {
+    position: absolute;
+    left: 16px;
+    top: -80px;
+    z-index: 5;
+    padding: 8px 14px;
+    background: #fff;
+}
+
+.skip-link:focus {
+    top: 8px;
+}
+
+/* Header */
+.site-header .wrap {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 2px 32px;
+    padding-top: 22px;
+    padding-bottom: 16px;
+}
+
+.brand {
+    color: var(--ink);
+    font-size: 1.4rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px 26px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.links a {
+    display: inline-block;
+    padding: 4px 0;
+}
+
+.site-header .links a {
+    color: var(--ink);
+    text-decoration: none;
+}
+
+.site-header .links a:hover {
+    color: var(--brick);
     text-decoration: underline;
 }
-h1 {
-    font-size: 2.3em;
-    font-family: 'Roboto','Helvetica', 'Arial', 'Sans-Serif';
-}
-p {
-    font-size: 1.2em;
-    line-height: 1.4em;
-    color: #333;
-}
-footer {
-    border-top: 1px solid #d5d5d5;
-    font-size: .8em;
+
+/* Introduction */
+.intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 32px clamp(32px, 5vw, 72px);
+    padding-top: clamp(32px, 6vw, 76px);
 }
 
-ul.posts { 
-    margin: 20px auto 40px; 
-    font-size: 1.2em;
+.intro .links {
+    margin-top: 1.4em;
 }
 
-ul.posts li {
-    list-style: none;
+.opening-line {
+    font-size: 1.6rem;
+    line-height: 1.35;
 }
 
-/* Use more of the screen on phones */
-@media (max-width: 600px) {
-    body {
-        margin: 30px auto;
-        width: 88%;
+/* Sections: heading on the left, content on the right */
+.section {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2.4fr);
+    gap: 24px clamp(32px, 5vw, 72px);
+    margin-top: clamp(64px, 9vw, 112px);
+}
+
+.section > div {
+    max-width: 38em;
+}
+
+/* What I care about */
+.story {
+    display: grid;
+    grid-template-columns: 190px minmax(0, 1fr);
+    align-items: center;
+    gap: 16px 40px;
+}
+
+.story + .story {
+    margin-top: 44px;
+}
+
+/* Contact and footer */
+.contact {
+    padding-top: 40px;
+}
+
+.site-footer .links {
+    margin-top: clamp(56px, 8vw, 96px);
+    padding: 20px 0 44px;
+    border-top: 1px solid var(--rule);
+}
+
+@media (max-width: 860px) {
+    .section {
+        grid-template-columns: minmax(0, 1fr);
     }
-    nav ul li, footer ul li {
-        display: inline-block;
-        line-height: 2;
+}
+
+@media (max-width: 680px) {
+    body {
+        font-size: 1.25rem;
+    }
+
+    .intro {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .intro img {
+        max-width: 340px;
+    }
+
+    .site-header .links {
+        gap: 0 18px;
+        font-size: 1.125rem;
+    }
+
+    .story {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .story img {
+        max-width: 170px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
     }
 }
