@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200">
+  <defs>
+    <filter id="ink" x="-5%" y="-5%" width="110%" height="110%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="2" seed="9"/>
+      <feDisplacementMap in="SourceGraphic" scale="2.2"/>
+    </filter>
+  </defs>
+  <g filter="url(#ink)" fill="none" stroke="#23282a" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <!-- stepped base -->
+    <path fill="#d9d4cb" d="M56 166 H184 V175 H56 Z M44 175 H196 V184 H44 Z M32 184 H208 V194 H32 Z"/>
+    <path stroke-width="0.7" d="M74 167 V174 M98 167 V174 M146 167 V174 M168 167 V174 M62 176 V183 M88 176 V183 M154 176 V183 M180 176 V183 M50 185 V193 M80 185 V193 M160 185 V193 M190 185 V193"/>
+    <path fill="#bdb6aa" d="M106 166 H134 L140 194 H100 Z"/>
+    <path stroke-width="0.8" d="M105 173 H135 M103 180 H137 M102 187 H138"/>
+    <!-- ground floor -->
+    <path fill="#a5503a" d="M82 126 H158 V166 H82 Z"/>
+    <path stroke="#7a3626" stroke-width="0.6" d="M82 133 H104 M82 140 H104 M82 147 H104 M82 154 H104 M82 161 H104 M136 133 H158 M136 140 H158 M136 147 H158 M136 154 H158 M136 161 H158 M90 126 V133 M97 133 V140 M89 140 V147 M97 147 V154 M90 154 V161 M144 126 V133 M151 133 V140 M143 140 V147 M151 147 V154 M144 154 V161"/>
+    <path fill="#4a3026" d="M104 130 H136 V166 H104 Z"/>
+    <path fill="#1f1714" d="M112 138 Q120 130 128 138 V166 H112 Z"/>
+    <path stroke="#c39a62" stroke-width="0.9" d="M108 132 V166 M132 132 V166 M120 136 V166 M106 132 H134"/>
+    <!-- lower roof -->
+    <path stroke-width="2" stroke="#4a3026" d="M84 144 L58 130 M92 142 L74 128 M156 144 L182 130 M148 142 L166 128"/>
+    <path fill="#80604a" d="M38 130 Q66 116 84 94 H156 Q174 116 202 130 Q120 121 38 130 Z"/>
+    <path fill="#b8392a" d="M38 130 Q120 121 202 130 L201 135 Q120 126 39 135 Z"/>
+    <path stroke-width="0.7" d="M50 125 Q74 113 90 95 M63 125 Q82 112 97 95 M76 124 Q91 111 104 95 M90 124 Q101 111 110 95 M105 123 Q111 110 116 95 M120 123 V95 M135 123 Q129 110 124 95 M150 124 Q139 111 130 95 M164 124 Q149 111 136 95 M177 125 Q158 112 143 95 M190 125 Q166 113 150 95"/>
+    <!-- upper floor and roof -->
+    <path fill="#a5503a" d="M96 78 H144 V94 H96 Z"/>
+    <path fill="#4a3026" d="M104 81 H114 V92 H104 Z M126 81 H136 V92 H126 Z"/>
+    <path stroke-width="1.8" stroke="#4a3026" d="M98 91 L78 80 M142 91 L162 80"/>
+    <path fill="#80604a" d="M60 80 Q84 68 100 48 H140 Q156 68 180 80 Q120 73 60 80 Z"/>
+    <path fill="#b8392a" d="M60 80 Q120 73 180 80 L179 85 Q120 78 61 85 Z"/>
+    <path stroke-width="0.7" d="M72 76 Q93 65 105 49 M85 75 Q101 63 110 49 M98 75 Q108 63 115 49 M112 74 Q116 62 118 49 M128 74 Q124 62 122 49 M142 75 Q132 63 125 49 M155 75 Q139 63 130 49 M168 76 Q147 65 135 49"/>
+    <!-- gilded top -->
+    <path fill="#a5503a" d="M108 39 H132 V48 H108 Z"/>
+    <path fill="#d3a040" d="M86 41 Q106 32 118 14 H122 Q134 32 154 41 Q120 36 86 41 Z"/>
+    <path stroke-width="0.7" d="M97 38 Q111 29 119 15 M109 37 Q116 27 119.500 15 M131 37 Q124 27 120.500 15 M143 38 Q129 29 121 15"/>
+    <path fill="#e2b23c" d="M116 14 Q120 9 124 14 Z M118 10 Q120 6 122 10 Z M120 7 V1"/>
+  </g>
+</svg>
